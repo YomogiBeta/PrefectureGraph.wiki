@@ -1,1 +1,1 @@
-Welcome to the PrefectureGraph wiki!
+これは株式会社ゆめみのコーティングテスト制作物のリポジトリである。
